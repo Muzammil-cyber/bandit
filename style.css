@@ -1,0 +1,76 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: #000;
+  overflow: hidden;
+}
+
+body {
+  color: #00ff66;
+  font-family: "Courier New", Courier, monospace;
+  text-shadow:
+    0 0 4px rgba(0, 255, 102, 0.6),
+    0 0 10px rgba(0, 255, 102, 0.25);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 255, 102, 0.04) 0,
+    rgba(0, 255, 102, 0.04) 1px,
+    rgba(0, 0, 0, 0.12) 2px,
+    rgba(0, 0, 0, 0.12) 4px
+  );
+  opacity: 0.45;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at center, rgba(0, 255, 102, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.35) 100%);
+}
+
+#app,
+#terminal {
+  width: 100%;
+  height: 100%;
+}
+
+#terminal {
+  box-sizing: border-box;
+  padding: 1rem;
+}
+
+.terminal {
+  background: transparent !important;
+  color: #00ff66;
+  text-shadow:
+    0 0 4px rgba(0, 255, 102, 0.75),
+    0 0 12px rgba(0, 255, 102, 0.3);
+}
+
+.terminal .terminal-output,
+.terminal .prompt,
+.terminal .cmd,
+.terminal .terminal-output > div,
+.terminal .terminal-output pre {
+  color: #00ff66;
+}
+
+.terminal .terminal-cursor {
+  background: #00ff66;
+}
+
+.terminal .terminal-output pre {
+  white-space: pre-wrap;
+}
